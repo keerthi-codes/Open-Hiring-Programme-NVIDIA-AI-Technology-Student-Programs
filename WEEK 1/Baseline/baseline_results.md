@@ -27,3 +27,27 @@ Python programs covering basic programming concepts and logical thinking.
 
 ## 6. Conclusion
 This baseline assessment helped me identify my current Python knowledge and areas for improvement.
+## 7. Baseline Assessment Results
+
+| Area | Result |
+|---|---|
+| Python fundamentals | Intermediate beginner |
+| Programming logic | Basic understanding |
+| Data literacy | Beginner |
+| Python exercises completed | 5 |
+| Python environment | Verified |
+
+## 8. Practical Work
+
+- Created Python programs.
+- Practised variables and data types.
+- Implemented basic programming exercises.
+- Tested program outputs.
+
+## 9. Evidence
+
+Screenshots of Python programs and their execution results are available in the Evidence folder.
+
+## 10. Conclusion
+
+Completed the Week 1 Python baseline activities and established a foundation for further learning in AI and Data Science.
